@@ -1,0 +1,9 @@
+let a = 1 
+let b = 2 
+a += 2
+b--
+b*= 3
+b %= 1
+let res = (a > b) && true ? 4 ** 2 : 4
+
+console.log(res)
